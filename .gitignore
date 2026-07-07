@@ -1,0 +1,62 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.egg
+*.pyc
+*.pyo
+
+# ── Node ──
+node_modules/
+.next/
+npm-debug.log*
+
+# ── IDE ──
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.orig
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Environment（.env.example 是模板，保留） ──
+.env
+.env.local
+!.env.example
+
+# ── MediaPipe 模型文件（约 15MB，开发时下载） ──
+backend/models/*
+!backend/models/.gitkeep
+
+# ── 数据库（SQLite 开发用） ──
+*.db
+*.db-journal
+*.db-wal
+*.sqlite3
+
+# ── 用户上传 / 生成文件 ──
+uploads/
+media/
+backend/static/
+
+# ── 日志 ──
+*.log
+output.txt
+logs/
+
+# ── Docker ──
+.docker/
+
+# ── 测试 ──
+.coverage
+htmlcov/
+.pytest_cache/
+test_*.py

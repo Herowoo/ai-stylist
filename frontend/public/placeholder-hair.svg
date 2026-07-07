@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="533" viewBox="0 0 400 533">
+  <rect width="400" height="533" fill="#f3e8ff"/>
+  <circle cx="200" cy="180" r="80" fill="#d8b4fe" opacity="0.5"/>
+  <path d="M100 280 Q200 500 300 280" fill="#d8b4fe" opacity="0.3"/>
+  <text x="200" y="420" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#a855f7">发型素材</text>
+</svg>

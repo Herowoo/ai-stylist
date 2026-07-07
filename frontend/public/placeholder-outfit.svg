@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="533" viewBox="0 0 400 533">
+  <rect width="400" height="533" fill="#e0f2fe"/>
+  <rect x="100" y="140" width="200" height="300" rx="10" fill="#bae6fd" opacity="0.6"/>
+  <path d="M100 140 L200 80 L300 140" fill="none" stroke="#7dd3fc" stroke-width="8"/>
+  <text x="200" y="500" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#0ea5e9">穿搭素材</text>
+</svg>
